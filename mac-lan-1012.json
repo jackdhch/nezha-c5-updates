@@ -1,0 +1,7 @@
+{
+  "version": 1012,
+  "sha256": "ff1999137fdf33af3e8813157fe1c507a67b5405699bcd67490c712b88e22334",
+  "installer_sha256": "f37ea7ddb7088a4f475258e03e322810ee71e2552314f98f54fb5966c69d6754",
+  "signer_spki": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEUud343PywG5lc2S7dELi8Q2Re3Sbw0rpOudHraFNn+wQdE8ffFdUUUPw6dGrp6QQIdq4o3uVyqjFAAceUnks/w==",
+  "signature_p256_sha256_der": "MEUCIQD2bCsi3pACBFfEalUe18tJbZyxaa/JIhn8pAMZ6zhioAIgMHozkLzXlfSTxCChSN+UKT/fob7pcHE0ZiD7R2c5tIw="
+}
